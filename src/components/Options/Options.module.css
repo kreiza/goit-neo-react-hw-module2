@@ -1,0 +1,59 @@
+.options {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 80px;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.good {
+  background-color: #4caf50;
+  color: white;
+}
+
+.good:hover {
+  background-color: #45a049;
+}
+
+.neutral {
+  background-color: #ff9800;
+  color: white;
+}
+
+.neutral:hover {
+  background-color: #f57c00;
+}
+
+.bad {
+  background-color: #f44336;
+  color: white;
+}
+
+.bad:hover {
+  background-color: #da190b;
+}
+
+.reset {
+  background-color: #607d8b;
+  color: white;
+}
+
+.reset:hover {
+  background-color: #546e7a;
+}
